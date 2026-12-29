@@ -1,0 +1,6 @@
+{
+  "name": "IT213 PIT Deployment Guide",
+  "description": "Interactive step-by-step guide, live command and Dockerfile generator, video demonstration checklist, and rubric tracker for the IT213 Platform Technologies Performance Individual Task.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
